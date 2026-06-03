@@ -1,0 +1,113 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "username": "Asna",
+      "password": "asna77",
+      "role": "employee"
+    },
+    {
+      "username": "asna",
+      "password": "asna77",
+      "role": "employee"
+    },
+    {
+      "username": "amina",
+      "password": "21345678",
+      "role": "employee"
+    },
+    {
+      "username": "iffah",
+      "password": "45678",
+      "role": "employee"
+    },
+    {
+      "username": "adulya",
+      "password": "37ijsqede",
+      "role": "employee"
+    },
+    {
+      "username": "selha",
+      "password": "eszuhijnk",
+      "role": "employee"
+    },
+    {
+      "username": "aysha",
+      "password": "asna77",
+      "role": "employee"
+    },
+    {
+      "username": "zenhan",
+      "password": "zenhan",
+      "role": "employee"
+    },
+    {
+      "username": "fiza",
+      "password": "fiza",
+      "role": "employee"
+    },
+    {
+      "username": "nazuk",
+      "password": "1234",
+      "role": "employee"
+    },
+    {
+      "username": "muneeb",
+      "password": "12345678",
+      "role": "employee"
+    }
+  ],
+  "leaves": [
+    {
+      "employee": "admin",
+      "fullDay": [
+        "2026-06-01",
+        "2026-06-02",
+        "0009-05-22",
+        "2026-01-04"
+      ],
+      "halfDay": [
+        "2026-06-03",
+        "2026-06-0w"
+      ]
+    },
+    {
+      "employee": "asna",
+      "fullDay": [
+        "2026-06-01",
+        "2026-06-02",
+        "2026-01-01",
+        "2026-03-03"
+      ],
+      "halfDay": [
+        "2026-06-03"
+      ]
+    },
+    {
+      "employee": "adulya",
+      "fullDay": [
+        "2026-02-04"
+      ],
+      "halfDay": []
+    },
+    {
+      "employee": "muneeb",
+      "fullDay": [
+        "2026-01-01"
+      ],
+      "halfDay": []
+    }
+  ],
+  "holidays": [
+    {
+      "monthKey": "2026-05",
+      "dates": [
+        "2026-01-02"
+      ]
+    }
+  ]
+}
